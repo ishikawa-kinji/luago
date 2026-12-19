@@ -1,0 +1,18 @@
+# Kompilierte Binärdateien & Bibliotheken
+luago.exe
+luagow.exe
+*.exe
+*.dll
+
+# Release-Artefakte
+dist/
+*.zip
+
+# Test- & Coverage-Artefakte
+*.test
+*.out
+coverage.html
+
+# IDE-Ordner
+.vscode/
+.idea/
